@@ -1,0 +1,135 @@
+:root {
+    --stone-100: hsl(30, 54%, 90%);
+    --stone-150: hsl(30, 18%, 87%);
+    --stone-600: hsl(30, 10%, 34%);
+    --stone-900: hsl(24, 5%, 18%);
+    --brown-800: hsl(14, 45%, 36%);
+    --rose-800: hsl(332, 51%, 32%);
+    --rose-50: hsl(330, 100%, 98%);
+}
+
+html {
+    box-sizing: border-box;
+}
+body {
+    background-color: var(--stone-150);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+main {
+    max-width: 600px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 20px;
+}
+img {
+    width: 100%;
+    border-radius: 15px;
+}
+h1 {
+    font-family: 'Young Serif';
+    font-weight: normal;
+    color: var(--stone-900);
+}
+h2 {
+    font-family: 'Young Serif';
+    font-weight: normal;
+    color: var(--brown-800);
+}
+h3 {
+    font-family: 'Outfit';
+    font-weight: 700;
+    color: var(--rose-800);
+}
+p{
+    font-family: 'Outfit';
+    font-size: 16px;
+    margin: 0;
+    margin-bottom: 15px;
+    color: var(--stone-600);
+}
+ol, ul {
+    padding-left: 1rem;
+}
+li {
+    font-family: 'Outfit';
+    font-size: 16px;
+    color: var(--stone-600);
+    margin-bottom: 10px;
+    padding-left: 1.5rem;
+}
+b {
+    font-family: 'Outfit';
+    color: var(--stone-900);
+}
+hr {
+    border: none;
+    border-top: 1px solid var(--stone-100);
+    margin: 30px 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+tr + tr td {
+  border-top: 1px solid var(--stone-150);
+}
+/* ------------------------------ */
+.attribution {
+    font-family: 'Outfit';
+    margin: 10px;
+}
+.col-title {
+    font-family: 'Outfit';
+    font-size: 16px;
+    color: var(--stone-600);
+    padding: 10px 0;
+    padding-left: 30px;
+}
+.col-info {
+    font-family: 'Outfit';
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--brown-800)
+}
+#prep-time {
+    background-color: var(--rose-50);
+    padding: 15px 30px;
+    border-radius: 15px;
+}
+li::marker {
+  margin-right: 0.6em;
+}
+@font-face {
+    font-family: 'Young Serif';
+    src: url(./assets/fonts/young-serif/YoungSerif-Regular.ttf) format('trueType');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Outfit';
+    src: url(./assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@media (max-width: 700px) {
+    main {
+        min-width: 0;
+        max-width: none;
+        padding: 0;
+        margin: 0;
+    }
+    main > * {
+        margin: 5%;
+    }
+    img {
+        margin: 0;
+        border-radius: 0;
+    }
+}
